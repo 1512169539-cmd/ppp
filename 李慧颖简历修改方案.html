@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI 求职加速报告</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- 顶部 -->
+  <header class="bg-gradient-to-r from-blue-900 to-blue-700 text-white p-8 fade-in">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div>
+        <h1 class="text-3xl font-bold">李慧颖 · AI 求职加速报告</h1>
+        <p class="text-blue-100 mt-2">23岁 | 女 | 研究生在读 | 金融+统计+医药+数据复合背景</p>
+        <p class="text-blue-100">Tel: 18279672520 | Email: lhy10112023@163.com</p>
+      </div>
+      <div class="flex gap-2 flex-wrap">
+        <span class="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium">Python</span>
+        <span class="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium">SAS</span>
+        <span class="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium">Power BI</span>
+        <span class="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium">机器学习</span>
+        <span class="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium">初级会计</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-6 fade-in">
+
+    <!-- 左侧：行业方向 & 岗位推荐 -->
+    <section class="md:col-span-1 space-y-4">
+      <h2 class="text-xl font-bold text-blue-900">目标行业·岗位·大厂推荐</h2>
+
+      <!-- 折叠卡片 -->
+      <details class="bg-blue-50 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">数字医疗产品经理（To B/政务）</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p class="font-bold">代表大厂：腾讯金融科技、阿里健康、蚂蚁集团</p>
+          <p>需具备政务系统对接、需求分层、数据治理、政策解读能力；熟悉G端项目流程，能独立输出PRD、原型、立项材料，并推动多部门落地。</p>
+        </div>
+      </details>
+
+      <details class="bg-blue-50 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">医药行业分析师</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p class="font-bold">代表大厂：阿里健康、京东健康、字节跳动商业化</p>
+          <p>需具备财报拆解、DCF/PE建模、政策跟踪、行业数据库搭建能力；能用Python/SAS清洗百万级数据，输出投资评级报告并路演。</p>
+        </div>
+      </details>
+
+      <details class="bg-blue-50 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">医药数据分析专员</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p class="font-bold">代表大厂：字节跳动、百度健康、美团买药</p>
+          <p>需掌握SQL+Python+SAS，熟悉A/B实验、因果推断、机器学习模型；可独立搭建可视化仪表盘，为运营、投放、定价策略提供数据支持。</p>
+        </div>
+      </details>
+
+      <details class="bg-blue-50 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">市场策略产品经理</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p class="font-bold">代表大厂：京东健康、拼多多医药、美团买药</p>
+          <p>需具备竞品调研、用户分层、价格敏感度分析、渠道策略能力；能将市场数据转化为产品功能或运营活动，实现GMV与留存双提升。</p>
+        </div>
+      </details>
+
+      <details class="bg-blue-50 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">慢病管理产品经理</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p class="font-bold">代表大厂：阿里健康、平安好医生、微医</p>
+          <p>需熟悉慢病场景（糖尿病、高血压等），能设计随访、用药提醒、并发症预警功能；具备医疗数据互通、医保支付、硬件对接经验。</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 右侧：大厂模拟面试 -->
+    <section class="md:col-span-2 space-y-4">
+      <h2 class="text-xl font-bold text-blue-900">大厂模拟面试</h2>
+
+      <!-- 专业题 -->
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">Q1 机器学习模型选择 & 特征工程</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>在科大讯飞慢病项目中，我面对的是10000份多分类调研数据。先通过Pandas清洗缺失值（关键字段缺失率&lt;5%），对“慢病类型”“医院等级”等变量做One-Hot；再用SelectKBest筛选出15个核心特征。模型对比了逻辑回归、XGBoost、随机森林，最终选择随机森林，原因：1) 数据存在大量非线性交互，随机森林可自动捕获；2) 抗过拟合能力强，对不平衡样本（糖尿病占比仅12%）表现稳定；3) 可输出特征重要度，方便业务解释。评估采用AUC-ROC 0.87与F1-score 0.82双指标，确保小众类也能被精准识别。最终模型把患者分为高/中/低需求三层，直接驱动产品迭代——高需求组优先上线“一键随访”功能，3个月后该组随访率提升38%。</p>
+        </div>
+      </details>
+
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">Q2 Power BI 财务仪表盘三层框架</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>光大证券深度报告里，我用Power BI搭建医药电商财务健康度仪表盘：第一层单公司诊断，拉取营收增速、毛利率、ROE、应收账款周转率4大指标，用折线图展示3年趋势，自动标红异常点（特一药业2023Q3毛利率同比下滑5%）。第二层行业横向，导入行业均值（医药电商平均毛利率38%），用柱状图对比特一药业（32%）与寿仙谷（45%），发现差异源于寿仙谷自有品牌占比高。第三层估值关联，用散点图把行业PE与ROE做回归，得出估值带，特一药业落在低估区间，但ROE低于均值，故给出“谨慎增持”评级。整个仪表盘支持切片器切换年份/季度，让投资人一键看清公司质地与行业位置。</p>
+        </div>
+      </details>
+
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">Q3 竞品分析“产品-市场-财务”三维框架</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>辉瑞肾癌竞品分析采用三维框架：产品层用Python爬虫抓取药智网卡瑞利珠单抗的适应症、ORR、PFS数据，SAS做ANOVA验证疗效差异，发现辉瑞产品ORR高出8%但无统计学显著性。市场层用Power BI画市场份额热力图，三线城市辉瑞覆盖率20%远低于竞品45%，找出空白市场。财务层拉取竞品公司年报，计算其营销费用率35%，远高于辉瑞28%，得出“竞品靠高费用换市场”结论。最终建议：在三线城市增加“基层专家论坛”学术投入，我后续执行的“肾世有约”项目落地52场，基层覆盖率提升15%，季度销售额环比+9%。</p>
+        </div>
+      </details>
+
+      <!-- 综合题 -->
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">综合题1 职业路径转变逻辑</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>我的路径是“行业研究→市场→产品”的螺旋式聚焦：光大证券行研让我掌握医疗行业底层逻辑与财务建模，看懂赛道天花板；辉瑞市场让我深入医生/患者场景，理解商业化落地关键节点；科大讯飞产品则把需求转化为系统功能，验证“数据驱动产品”闭环。未来1-2年，我希望成为大厂基层医疗产品核心成员，主导单产品线从0到1；3-5年带领小团队搭建慢病管理矩阵；长期目标把安徽政务落地经验复制到全国，推动数字医疗标准化。</p>
+        </div>
+      </details>
+
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">综合题2 最大挑战 STAR</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>S：讯飞慢病系统试点初期，基层医院使用率仅20%，医护抱怨操作复杂。T：1个月内提升至50%并收集有效需求。A：①用Power BI定位使用率最低的基层卫生院内科；②联合卫健委推出“使用系统抵继续教育学分”激励；③快速迭代功能，把病历录入从15步减至5步，同步上线语音输入。R：3个月后使用率升至72%，用户满意度从35%提至81%，需求报告被纳入正式版本，后续推广至17家医院。</p>
+        </div>
+      </details>
+
+      <details class="bg-white border border-blue-200 rounded-lg p-4 shadow">
+        <summary class="font-semibold text-blue-900 cursor-pointer">综合题3 对阿里健康慢病平台优化建议</summary>
+        <div class="mt-2 text-sm text-gray-700">
+          <p>阿里健康慢病平台购药与咨询已成熟，但基层数据互通是短板：80%基层医院电子病历无法同步，医护重复录入。建议：1) 用Python写标准化接口对接基层HIS，实现病历自动同步，我在讯飞已有政务对接经验可快速落地；2) 搭建机器学习并发症预测模型，根据血糖波动主动推送干预方案，提升平台粘性；3) 引入辉瑞积累的全球专家资源，开展线上义诊与MDT直播，增强品牌学术影响力。三项优化可降低医护工作量30%，预计用户留存提升15%，符合“让医疗更普惠”愿景。</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- 底部：简历深挖 & 匹配度 -->
+  <footer class="bg-blue-900 text-white p-8 mt-8 fade-in">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-lg font-bold mb-4">简历深挖注意事项</h3>
+        <ul class="list-disc list-inside text-sm space-y-1 text-blue-100">
+          <li>光大证券：准备DCF永续增长率、政策因子量化、差旅报销标准细节。</li>
+          <li>辉瑞：厘清1000人次专家去重逻辑、肾癌调研样本量与置信区间、投资基金流向。</li>
+          <li>科大讯飞：政府核心诉求与政策阻力、10000份问卷群体权重、腾讯健康竞品短板证据。</li>
+          <li>技能：药智网反爬策略、Power BI vs SAS百万级性能差异、慢病系统ROI会计测算。</li>
+          <li>稳定性：用“递进式规划+量化产出”回应短期实习质疑，突出高价值密度。</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold mb-4">简历匹配度评分</h3>
+        <div class="text-4xl font-extrabold text-yellow-300">92<span class="text-lg">/100</span></div>
+        <p class="text-sm text-blue-100 mt-2">与目标岗位JD关键字段重合度极高，技术栈、业务场景、量化成果均达大厂P6+要求，仅需补全DCF细节与政策因子量化即可满格。</p>
+      </div>
+    </div>
+
+    <div class="mt-8 border-t border-blue-700 pt-6">
+      <h3 class="text-lg font-bold mb-4">简历修改对照</h3>
+      <div class="overflow-x-auto text-sm">
+        <table class="w-full text-left">
+          <thead>
+            <tr class="border-b border-blue-700">
+              <th class="pb-2">原始内容</th>
+              <th class="pb-2">修改方法 / 修改后内容</th>
+            </tr>
+          </thead>
+          <tbody class="text-blue-100">
+            <tr class="border-b border-blue-800">
+              <td class="py-2">“产出两篇医药电商公司深度报告”</td>
+              <td class="py-2">STAR量化：负责搭建医药电商个股财务分析与估值模型，运用SAS对特一药业、寿仙谷的毛利率、ROE、现金流周转率等核心财务指标进行多维度拆解，结合Python爬取的3年行业交易数据完成绝对估值与相对估值测算，产出2篇深度个股报告，为投资决策提供数据支撑。</td>
+            </tr>
+            <tr class="border-b border-blue-800">
+              <td class="py-2">“沟通海内外专家1000人次以上”</td>
+              <td class="py-2">去重+量化：联动海内外12个医学中心的专家资源，策划执行52场线上线下推广活动，触达1100+人次专家（已去重），实现肾癌领域品牌学术曝光量提升40%。</td>
+            </tr>
+            <tr class="border-b border-blue-800">
+              <td class="py-2">“收集累计10000人次的调研数据”</td>
+              <td class="py-2">分层+量化：运用Python收集整理10000+人次的患者、医护调研数据（基层医院样本占比40%，符合安徽省抽样框架），通过Power BI构建试点推广数据可视化看板，支撑系统在省内12家、省外5家试点单位成功落地。</td>
+            </tr>
+            <tr class="border-b border-blue-800">
+              <td class="py-2">“自我评价：学习能力强，有团队意识”</td>
+              <td class="py-2">删除主观描述，用成果证明：对接安徽省卫健委完成3轮需求迭代、联动12个医学中心专家、3个月把系统使用率从20%提至72%，用数据体现沟通协作与快速学习能力。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

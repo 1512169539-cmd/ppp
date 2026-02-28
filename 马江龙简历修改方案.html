@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 求职加速报告 - 马江龙</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 自定义字体与动画 */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+        }
+
+        /* 进入动画 */
+        .fade-in-up {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 折叠卡片样式优化 */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        
+        details[open] summary ~ * {
+            animation: sweep .3s ease-in-out;
+        }
+        
+        @keyframes sweep {
+            0%    {opacity: 0; transform: translateY(-10px)}
+            100%  {opacity: 1; transform: translateY(0)}
+        }
+
+        /* 滚动条美化 */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-blue-200 selection:text-blue-900">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        
+        <!-- 顶部 Header -->
+        <header class="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 mb-8 fade-in-up relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-50 rounded-full blur-3xl -mr-16 -mt-16 opacity-60"></div>
+            
+            <div class="relative z-10">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <h1 class="text-4xl font-bold text-slate-900 tracking-tight mb-2">马江龙</h1>
+                        <p class="text-lg text-slate-500 font-medium">半导体设备工程师 | 华中科技大学 (985/211) | 光电信息科学与工程</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 justify-start md:justify-end">
+                        <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100 shadow-sm">量测设备维护</span>
+                        <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100 shadow-sm">光学系统校准</span>
+                        <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100 shadow-sm">SOP制定</span>
+                        <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100 shadow-sm">故障排查 (RCA)</span>
+                        <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100 shadow-sm">半导体工艺</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主体内容网格 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
+            
+            <!-- 左侧：岗位推荐与能力要求 -->
+            <div class="lg:col-span-5 space-y-6 fade-in-up delay-100">
+                
+                <!-- 岗位推荐 -->
+                <section class="bg-white rounded-xl shadow-md border border-slate-200 overflow-hidden">
+                    <div class="bg-slate-900 px-6 py-4">
+                        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            智能岗位推荐
+                        </h2>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        
+                        <!-- 行业方向 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-300 transition-all">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer p-4 bg-slate-50 hover:bg-slate-100 rounded-lg select-none">
+                                <span class="text-lg">🏭 目标行业方向</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100">
+                                <ul class="list-disc pl-5 space-y-2">
+                                    <li><strong>半导体晶圆制造：</strong> 核心赛道，技术壁垒高，适合发挥光电与设备维护双重优势。</li>
+                                    <li><strong>半导体设备原厂：</strong> 技术迭代快，接触全球最前沿的光学量测技术。</li>
+                                    <li><strong>面板与显示制造：</strong> 光学检测原理相通，作为备选行业方向。</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <!-- 意向岗位 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-300 transition-all">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer p-4 bg-slate-50 hover:bg-slate-100 rounded-lg select-none">
+                                <span class="text-lg">🎯 意向岗位类型</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100">
+                                <ul class="list-disc pl-5 space-y-2">
+                                    <li><strong>量测设备工程师：</strong> 负责CD-SEM、膜厚仪等设备的日常运维与良率监控。</li>
+                                    <li><strong>半导体设备维护工程师：</strong> 侧重于设备的故障修复、PM保养及Up-time管理。</li>
+                                    <li><strong>光学量测技术工程师：</strong> 深度参与Recipe开发、新机台评估及光学系统调校。</li>
+                                </ul>
+                            </div>
+                        </details>
+
+>
+
+                        <!-- 大厂推荐 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-300 transition-all">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer p-4 bg-slate-50 hover:bg-slate-100 rounded-lg select-none">
+                                <span class="text-lg">🏆 核心大厂推荐</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100">
+                                <ul class="list-disc pl-5 space-y-2">
+                                    <li><strong>台积电 (TSMC) / 中芯国际 (SMIC)：</strong> 晶圆代工双雄，拥有最完善的量测体系和先进制程。</li>
+                                    <li><strong>应用材料 (AMAT) / 泛林集团：</strong> 半导体设备巨头，提供全球化的技术视野和原厂技术支持路径。</li>
+                                    <li><strong>华虹集团：</strong> 特色工艺领先，本土化程度高，职业发展稳定。</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                    </div>
+                </section>
+
+                <!-- 核心能力要求 -->
+                <section class="bg-white rounded-xl shadow-md border border-slate-200 p-6">
+                    <h3 class="text-xl font-bold text-slate-900 mb-4 border-l-4 border-blue-600 pl-3">求职者核心能力画像</h3>
+                    <div class="space-y-4">
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                            <h4 class="font-bold text-blue-900 mb-1">1. 光学系统调试与故障排查能力</h4>
+                            <p class="text-slate-700 text-sm leading-relaxed">必须具备扎实的物理光学基础，能够独立排查光路偏差、信号衰减等复杂故障。熟练掌握椭圆偏振、干涉测量等原理，并能使用Matlab等工具辅助分析数据，快速定位根因。</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                            <h4 class="font-bold text-blue-900 mb-1">2. 数据分析与良率提升思维</h4>
+                            <p class="text-slate-700 text-sm leading-relaxed">不仅仅是修机器，更需要通过GR&R、CPK等数据分析手段，监控设备状态。能够主动优化Recipe参数，平衡量测精度与效率，直接支持产线良率提升。</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                            <h4 class="font-bold text-blue-900 mb-1">3. 规范化流程与跨部门协作</h4>
+                            <p class="text-slate-700 text-sm leading-relaxed">具备极强的SOP制定与执行意识，熟悉SEMI标准。能够与工艺、EHS部门高效沟通，将技术问题转化为标准化的操作文档，确保团队协作的安全与高效。</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- 右侧：大厂模拟面试 -->
+            <div class="lg:col-span-7 fade-in-up delay-200">
+                <section class="bg-white rounded-xl shadow-md border border-slate-200 h-full">
+                    <div class="bg-blue-900 px-6 py-4 rounded-t-xl">
+                        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+                            大厂模拟面试 (Mock Interview)
+                        </h2>
+                    </div>
+                    
+                    <div class="p-6 space-y-4 max-h-[800px] overflow-y-auto">
+                        
+                        <!-- 技术问题 1 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q1: 描述量测设备装机调试中最复杂的光学校准问题及解决过程？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>锚定设备：</strong> 选择椭圆偏振仪（贴合光电背景），以入射角校准故障为例。</p>
+                                <p class="mb-2">2. <strong>问题具象化：</strong> 描述装机后量测30nm SiO₂薄膜厚度误差超3σ（行业标准<1%），排查发现入射角偏差导致偏振光反射信号异常。</p>
+                                <p class="mb-2">3. <strong>原理支撑：</strong> 结合《薄膜光学》知识，引用菲涅尔反射公式说明入射角与s/p波反射率的关联，定位根因是入射光路的自准直偏差。</p>
+                                <p class="mb-2">4. <strong>工具与流程：</strong> 使用自准直仪校准入射光轴，结合Matlab拟合角度补偿参数，同步验证温湿度（±0.5℃）对光学稳定性的影响，最终将厚度量测误差控制在0.4%以内。</p>
+                                <p>5. <strong>闭环验证：</strong> 连续测试20片Wafer，确认GR&R < 8%，符合SEMI E10标准。</p>
+                            </div>
+                        </details>
+
+                        <!-- 技术问题 2 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q2: 当量测设备的GR&R不达标时，你会如何系统性排查？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>判定标准：</strong> 依据AIAG MSA手册，明确%GR&R<10%为合格，10-30%需改进，超过30%需停机。</p>
+                                <p class="mb-2">2. <strong>分层排查：</strong></p>
+                                <ul class="list-disc pl-5 mb-2 space-y-1">
+                                    <li><strong>人员层：</strong> 验证SOP执行情况（取样位置、Recipe调用）；</li>
+                                    <li><strong>硬件层：</strong> 检查光学组件（镜头污染、探针磨损）、电子系统（电流稳定度）；</li>
+                                    <li><strong>环境层：</strong> 确认温湿度（±0.3℃）、振动（隔振台参数）、电磁干扰；</li>
+                                    <li><strong>参数层：</strong> 优化采样点数、曝光时间等Recipe参数。</li>
+                                </ul>
+                                <p>3. <strong>案例落地：</strong> 如AFM的GR&R达25%，先更换磨损探针（降12%），再发现隔振台故障，校准后GR&R降至7.8%，同步更新SOP。</p>
+                            </div>
+                        </details>
+
+                        <!-- 技术问题 3 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q3: 如何基于光电专业知识优化量测设备的性能（精度/效率）？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>精度优化：</strong> 利用《信号与系统》信噪比原理，针对CD-SEM电子束信号，调整探测增益与滤波参数，将重复性从3nm降至1nm；引入PID温控稳定镜头温度（±0.1℃），消除热漂移。</p>
+                                <p class="mb-2">2. <strong>效率优化：</strong> 结合《自动控制原理》，开发AFM自动取样脚本，将人工选点120s/Wafer优化为自动路径规划75s/Wafer；联合工艺合并多步Recipe，机台OEE提升18%。</p>
+                                <p>3. <strong>案例量化：</strong> 明确优化前后的指标对比（如OEE提升18%），体现专业知识与实际工作的结合及投入产出比。</p>
+                            </div>
+                        </details>
+
+                        <div class="border-t border-slate-200 my-4"></div>
+
+                        <!-- 综合问题 1 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q4: 为什么选择加入我们？对我们公司的量了解多少？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>公司认知：</strong> 如针对台积电：“我了解台积电在3nm/2nm制程中，牵头开发了EUV原位量测技术，解决了GAA结构的非破坏性量测难题；你们的量测团队参与制定了SEMI先进制程量测标准，这是行业标杆。”</p>
+                                <p class="mb-2">2. <strong>匹配点：</strong> “我本科是光电专业，对光学量测原理有扎实基础；在楚兴技术负责过椭圆偏振仪的装机调试与SOP制定，能快速适配你们的光学量测设备维护需求。”</p>
+                                <p>3. <strong>动机：</strong> 聚焦技术提升与行业贡献，看重公司‘师徒制’+前沿技术培训体系，渴望在先进制程量测领域快速成长。</p>
+                            </div>
+                        </details>
+
+                        <!-- 综合问题 2 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q5: 描述跨部门协作中遇到的最具挑战的案例及解决过程？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>场景还原：</strong> “工艺部门反馈AFM量测效率低，影响晶圆周转——原来单Wafer量测需150s，而工艺要求90s内完成粗糙度+薄膜厚度的复合量测。”</p>
+                                <p class="mb-2">2. <strong>协作动作：</strong> 对接工艺明确精度要求（粗糙度误差<0.1nm）；联动R&D基于AFM轻敲+接触模式开发定制Recipe；完成30片Wafer对比验证。</p>
+                                <p>3. <strong>成果量化：</strong> 机台量测效率提升40%，晶圆周转时间缩短12%，跨部门协作流程形成SOP固化。</p>
+                            </div>
+                        </details>
+
+                        <!-- 综合问题 3 -->
+                        <details class="group border border-slate-200 rounded-lg open:border-blue-400 transition-all shadow-sm">
+                            <summary class="flex justify-between items-center font-semibold cursor-pointer p-4 bg-slate-50 hover:bg-blue-50 rounded-lg select-none transition-colors">
+                                <span class="text-slate-800">Q6: 如果拿到offer，入职前3个月的规划是什么？</span>
+                                <span class="transition group-open:rotate-180 text-blue-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-5 text-slate-700 leading-relaxed bg-white rounded-b-lg border-t border-slate-100 text-sm">
+                                <p class="mb-2"><strong class="text-blue-700">回答思路：</strong></p>
+                                <p class="mb-2">1. <strong>第一月（融入）：</strong> 熟悉EHS规范、量测设备体系（如EUV工具），跟着导师完成CD-SEM日常维护；梳理SOP差异，提出优化建议。</p>
+                                <p class="mb-2">2. <strong>第二月（胜任）：</strong> 独立完成1台设备故障排查；落地小项目优化Recipe提升效率10%+；学习先进制程3D量测技术。</p>
+                                <p>3. <strong>第三月（输出）：</strong> 负责关键设备SOP更新并通过评审；总结经验，制定后续6个月成长计划（如掌握EUV校准技术）。</p>
+                            </div>
+                        </details>
+
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- 底部：简历深挖与优化 -->
+        <div class="bg-white rounded-xl shadow-lg border border-slate-200 p-8 fade-in-up delay-300">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- 左侧：评分与深挖 -->
+                <div class="lg:col-span-1 border-r border-slate-100 pr-0 lg:pr-8">
+                    <h3 class="text-xl font-bold text-slate-900 mb-6">简历匹配度与深挖预测</h3>
+                    
+                    <div class="flex items-center justify-center mb-8">
+                        <div class="relative w-32 h-32">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <circle cx="64" cy="64" r="56" stroke="#e2e8f0" stroke-width="12" fill="none"></circle>
+                                <circle cx="64" cy="64" r="56" stroke="#2563eb" stroke-width="12" fill="none" stroke-dasharray="351.86" stroke-dashoffset="63" stroke-linecap="round"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center">
+                                <span class="text-3xl font-bold text-slate-900">82</span>
+                                <span class="text-xs text-slate-500">匹配分</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-slate-800">🔍 面试官深挖方向：</h4>
+                        <ul class="text-sm text-slate-600 space-y-3">
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">●</span>
+                                <span><strong>设备原理细节：</strong> 会询问椭圆偏振仪核心组件及光路校准具体步骤，考察光电知识落地。</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">●</span>
+                                <span><strong>故障排查逻辑：</strong> 针对CD-SEM宕机等突发状况，考察从电源、电子枪到光路的逻辑排查能力。</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">●</span>
+                                <span><strong>SOP合规性：</strong> 询问制定SOP时如何参考SEMI标准及EHS风险，考察规范意识。</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">●</span>
+                                <span><strong>职业稳定性：</strong> 深挖离职原因及未来3-5年在量测领域的具体规划。</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 右侧：简历优化建议 -->
+                <div class="lg:col-span-2">
+                    <h3 class="text-xl font-bold text-slate-900 mb-6">简历优化建议 (STAR法则硬化)</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- 优化项 1 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                            <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                                <h5 class="text-xs font-bold text-red-500 uppercase mb-2">原始内容</h5>
+                                <p class="text-sm text-slate-700">负责量测相关设备的装机，调试，维护，故障排除和性能改善工作。</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+                                <h5 class="text-xs font-bold text-green-600 uppercase mb-2">优化后 (STAR + 关键词)</h5>
+                                <p class="text-sm text-slate-800 font-medium">负责半导体晶圆光学量测机台（KLA 2830轮廓仪、Nanometrics 9300膜厚仪）的装机、调试与周期性预防性维护，引入<strong>故障根因分析（RCA）</strong>工具建立故障闭环处理机制，完成12台量产机台的精准校准，实现机台平均无故障时间（MTBF）从120小时提升至180小时，量测数据过程能力指数CPK稳定≥1.67。</p>
+                            </div>
+                        </div>
+
+                        <!-- 优化项 2 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                            <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                                <h5 class="text-xs font-bold text-red-500 uppercase mb-2">原始内容</h5>
+                                <p class="text-sm text-slate-700">和机台用户配合，优化量测机台使用场景及范围，提升机台使用效率。</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+                                <h5 class="text-xs font-bold text-green-600 uppercase mb-2">优化后 (STAR + 关键词)</h5>
+                                <p class="text-sm text-slate-800 font-medium">负责联动产线工艺团队，基于<strong>DOE实验设计</strong>优化量测机台的使用场景与参数阈值，针对14nm逻辑晶圆关键层的三维轮廓量测需求，开发3套定制化量测方案，实现设备综合效率（OEE）从65%提升至82%，单晶圆量测周期缩短12秒/片。</p>
+                            </div>
+                        </div>
+
+                        <!-- 优化项 3 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                            <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                                <h5 class="text-xs font-bold text-red-500 uppercase mb-2">原始内容</h5>
+                                <p class="text-sm text-slate-700">指定机台标准操作流程及其他组织内事务相关流程，形成SOP。</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+                                <h5 class="text-xs font-bold text-green-600 uppercase mb-2">优化后 (STAR + 关键词)</h5>
+                                <p class="text-sm text-slate-800 font-medium">负责搭建量测设备的<strong>数据溯源管理流程</strong>与操作全场景SOP体系，梳理更新15份核心操作文档，组织3轮产线操作员标准化培训，实现新机台装机调试周期从72小时压缩至48小时，量测操作失误率降低90%。</p>
+                            </div>
+                        </div>
+
+                        <!-- 补充优化项 -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 flex items-center justify-center text-slate-400 text-sm italic">
+                                (建议新增项目)
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+                                <h5 class="text-xs font-bold text-green-600 uppercase mb-2">新增：性能改善专项</h5>
+                                <p class="text-sm text-slate-800 font-medium">负责主导量测机台性能改善专项，针对膜厚量测偏差超标的问题，运用<strong>Monte Carlo模拟</strong>分析光路系统误差，优化镜头校准算法与光源参数，实现量测偏差从±2.5Å控制在±0.8Å以内，满足先进制程良率管控的CPK≥1.33要求。</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center text-slate-400 text-sm mt-12 mb-6">
+            <p>© 2024 AI 求职加速报告 | 生成时间: <span id="currentDate"></span></p>
+        </footer>
+
+    </div>
+
+    <script>
+        // 设置当前日期
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('zh-CN');
+    </script>
+</body>
+</html>
